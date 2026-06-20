@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="logo-wrapper">
+    
+      <img src="./pokemon.gif" alt="pokemon" class="logo" />
+    </div>
+  </header>
+
+  <section class="controls">
+    <input type="text" id="searchInput" class="ctrl-input" placeholder="search your pokemon" />
+    <select id="typeFilter" class="ctrl-select">
+      <option value="all">all</option>
+      <option value="fire">Fire</option>
+      <option value="water">Water</option>
+      <option value="grass">Grass</option>
+      <option value="poison">Poison</option>
+    </select>
+    <select id="sortSelect" class="ctrl-select">
+      <option value="id-asc">sort</option>
+      <option value="id-asc">ID ↑</option>
+      <option value="id-desc">ID ↓</option>
+      <option value="name-asc">Name AZ</option>
+      <option value="name-desc">Name ZA</option>
+    </select>
+    <button id="searchBtn" class="ctrl-btn">search</button>
+  </section>
+
+  <div id="cards"></div>
+
+  <!-- Avval pokemons.js, keyin main.js ! -->
+  <script src="./pokemons.js"></script>
+  <script src="./main.js"></script>
+
+</body>
+</html>
